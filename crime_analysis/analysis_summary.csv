@@ -1,0 +1,2 @@
+Total_Crimes,Date_Range_Start,Date_Range_End,Areas_Covered,Crime_Types,Top_Crime_Area,Top_Crime_Type,Avg_Victim_Age,Peak_Crime_Day,Yearly_Trend_Slope,Trend_P_Value,Gini_Coefficient,Top_10_Percent_Concentration,Recent_3Month_Change
+185715,2020-01-01,2023-07-03,21,104,Central,THEFT OF IDENTITY,39.9992569259349,Friday,377.19163394744794,1.0766533066702476e-08,0.12278183545447896,14.478636620628382,-8.237466623412272
